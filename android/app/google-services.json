@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1040861499674",
+    "project_id": "womza-13dc6",
+    "storage_bucket": "womza-13dc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040861499674:android:609963722b9abbe7ff1ca3",
+        "android_client_info": {
+          "package_name": "com.womza.womza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt8P00U_pXZ1tD1N1Kjf5keWMd64_i1K4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
